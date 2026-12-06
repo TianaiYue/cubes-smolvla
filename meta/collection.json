@@ -1,0 +1,198 @@
+{
+  "repo_id": "local/cubes_all",
+  "settings": {
+    "home": {
+      "shoulder_pan": -9.7,
+      "shoulder_lift": -70.0,
+      "elbow_flex": 46.1,
+      "wrist_flex": 74.8,
+      "wrist_roll": -99.6,
+      "gripper": 35.4
+    },
+    "joint_unit": "degrees",
+    "gripper_unit": "percent",
+    "fps": 30,
+    "cameras": {
+      "wrist": {
+        "type": "opencv",
+        "index_or_path": 0,
+        "width": 640,
+        "height": 480,
+        "fps": 30
+      }
+    },
+    "lerobot_version": "0.6.2",
+    "follower_calibration_sha256": "9faf1aa4743f0c794419ccd400b1cebd95326d9992fd2d71448d971a8f90c95b",
+    "leader_calibration_sha256": "48459686b8ca9b4b922155aa5dd577a3534caeb0b74dfe703bd1b391421fd57d"
+  },
+  "sources": [
+    {
+      "color": "red",
+      "prompt": "Pick up the red cube and place it in the tray.",
+      "home": {
+        "shoulder_pan": -9.7,
+        "shoulder_lift": -70.0,
+        "elbow_flex": 46.1,
+        "wrist_flex": 74.8,
+        "wrist_roll": -99.6,
+        "gripper": 35.4
+      },
+      "joint_unit": "degrees",
+      "gripper_unit": "percent",
+      "fps": 30,
+      "cameras": {
+        "wrist": {
+          "type": "opencv",
+          "index_or_path": 0,
+          "width": 640,
+          "height": 480,
+          "fps": 30
+        }
+      },
+      "repo_id": "local/cube_red",
+      "lerobot_version": "0.6.2",
+      "follower_calibration_sha256": "9faf1aa4743f0c794419ccd400b1cebd95326d9992fd2d71448d971a8f90c95b",
+      "leader_calibration_sha256": "48459686b8ca9b4b922155aa5dd577a3534caeb0b74dfe703bd1b391421fd57d"
+    },
+    {
+      "color": "orange",
+      "prompt": "Pick up the orange cube and place it in the tray.",
+      "home": {
+        "shoulder_pan": -9.7,
+        "shoulder_lift": -70.0,
+        "elbow_flex": 46.1,
+        "wrist_flex": 74.8,
+        "wrist_roll": -99.6,
+        "gripper": 35.4
+      },
+      "joint_unit": "degrees",
+      "gripper_unit": "percent",
+      "fps": 30,
+      "cameras": {
+        "wrist": {
+          "type": "opencv",
+          "index_or_path": 0,
+          "width": 640,
+          "height": 480,
+          "fps": 30
+        }
+      },
+      "repo_id": "local/cube_orange",
+      "lerobot_version": "0.6.2",
+      "follower_calibration_sha256": "9faf1aa4743f0c794419ccd400b1cebd95326d9992fd2d71448d971a8f90c95b",
+      "leader_calibration_sha256": "48459686b8ca9b4b922155aa5dd577a3534caeb0b74dfe703bd1b391421fd57d"
+    },
+    {
+      "color": "yellow",
+      "prompt": "Pick up the yellow cube and place it in the tray.",
+      "home": {
+        "shoulder_pan": -9.7,
+        "shoulder_lift": -70.0,
+        "elbow_flex": 46.1,
+        "wrist_flex": 74.8,
+        "wrist_roll": -99.6,
+        "gripper": 35.4
+      },
+      "joint_unit": "degrees",
+      "gripper_unit": "percent",
+      "fps": 30,
+      "cameras": {
+        "wrist": {
+          "type": "opencv",
+          "index_or_path": 0,
+          "width": 640,
+          "height": 480,
+          "fps": 30
+        }
+      },
+      "repo_id": "local/cube_yellow",
+      "lerobot_version": "0.6.2",
+      "follower_calibration_sha256": "9faf1aa4743f0c794419ccd400b1cebd95326d9992fd2d71448d971a8f90c95b",
+      "leader_calibration_sha256": "48459686b8ca9b4b922155aa5dd577a3534caeb0b74dfe703bd1b391421fd57d"
+    },
+    {
+      "color": "blue",
+      "prompt": "Pick up the blue cube and place it in the tray.",
+      "home": {
+        "shoulder_pan": -9.7,
+        "shoulder_lift": -70.0,
+        "elbow_flex": 46.1,
+        "wrist_flex": 74.8,
+        "wrist_roll": -99.6,
+        "gripper": 35.4
+      },
+      "joint_unit": "degrees",
+      "gripper_unit": "percent",
+      "fps": 30,
+      "cameras": {
+        "wrist": {
+          "type": "opencv",
+          "index_or_path": 0,
+          "width": 640,
+          "height": 480,
+          "fps": 30
+        }
+      },
+      "repo_id": "local/cube_blue",
+      "lerobot_version": "0.6.2",
+      "follower_calibration_sha256": "9faf1aa4743f0c794419ccd400b1cebd95326d9992fd2d71448d971a8f90c95b",
+      "leader_calibration_sha256": "48459686b8ca9b4b922155aa5dd577a3534caeb0b74dfe703bd1b391421fd57d"
+    },
+    {
+      "color": "green",
+      "prompt": "Pick up the green cube and place it in the tray.",
+      "home": {
+        "shoulder_pan": -9.7,
+        "shoulder_lift": -70.0,
+        "elbow_flex": 46.1,
+        "wrist_flex": 74.8,
+        "wrist_roll": -99.6,
+        "gripper": 35.4
+      },
+      "joint_unit": "degrees",
+      "gripper_unit": "percent",
+      "fps": 30,
+      "cameras": {
+        "wrist": {
+          "type": "opencv",
+          "index_or_path": 0,
+          "width": 640,
+          "height": 480,
+          "fps": 30
+        }
+      },
+      "repo_id": "local/cube_green",
+      "lerobot_version": "0.6.2",
+      "follower_calibration_sha256": "9faf1aa4743f0c794419ccd400b1cebd95326d9992fd2d71448d971a8f90c95b",
+      "leader_calibration_sha256": "48459686b8ca9b4b922155aa5dd577a3534caeb0b74dfe703bd1b391421fd57d"
+    },
+    {
+      "color": "purple",
+      "prompt": "Pick up the purple cube and place it in the tray.",
+      "home": {
+        "shoulder_pan": -9.7,
+        "shoulder_lift": -70.0,
+        "elbow_flex": 46.1,
+        "wrist_flex": 74.8,
+        "wrist_roll": -99.6,
+        "gripper": 35.4
+      },
+      "joint_unit": "degrees",
+      "gripper_unit": "percent",
+      "fps": 30,
+      "cameras": {
+        "wrist": {
+          "type": "opencv",
+          "index_or_path": 0,
+          "width": 640,
+          "height": 480,
+          "fps": 30
+        }
+      },
+      "repo_id": "local/cube_purple",
+      "lerobot_version": "0.6.2",
+      "follower_calibration_sha256": "9faf1aa4743f0c794419ccd400b1cebd95326d9992fd2d71448d971a8f90c95b",
+      "leader_calibration_sha256": "48459686b8ca9b4b922155aa5dd577a3534caeb0b74dfe703bd1b391421fd57d"
+    }
+  ]
+}

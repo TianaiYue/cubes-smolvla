@@ -1,0 +1,23 @@
+# SmolVLA cube manipulation
+
+Training code, demonstrations, and checkpoints for placing a cube of a requested color in a tray. The run fine-tuned `lerobot/smolvla_base` using a wrist camera and six robot state values. It sampled 20 demonstrations for each of six colors from 300 available episodes. The 120 training episodes contain 79,795 frames. Training completed 20,000 steps with batch size 8. The final logged training loss was 0.022. Physical robot performance has not been evaluated in this run.
+
+## Files
+
+- `train.py` prepares the local dataset and launches training. The original frame data and metadata are under `data/` and `meta/`. The prepared metadata and exact episode list are under `smol_120_v1_dataset/`.
+- `train.log` and `setup.log` are the original logs.
+- The [training release](https://github.com/TianaiYue/cubes-smolvla/releases/tag/smol-120-v1) contains the wrist-camera videos, every 2,000-step checkpoint with its optimizer and training state, and a standalone final model ZIP. Extract the video and checkpoint TAR files at the repository root to restore their original layout. SHA256SUMS lists the asset hashes.
+- `upstream/lerobot/` contains the inference and robot control source files from the installed Hugging Face LeRobot 0.4.4 package, with its license. Use the installed package to run these modules.
+
+## Train
+
+Use Python 3.11. The run used PyTorch 2.8.0, torchvision 0.23.0, torchcodec 0.6.0, and LeRobot 0.4.4. After extracting the videos, run the following from the repository root on a CUDA machine.
+
+```bash
+pip install 'lerobot[smolvla]==0.4.4' 'torch==2.8.0' 'torchvision==0.23.0' 'torchcodec==0.6.0'
+python train.py --device cuda --output ./runs
+```
+
+## Load the final model
+
+Download `smol_120_v1_020000.zip` from the release, then run `unzip smol_120_v1_020000.zip -d final_model`. Set LeRobot's `--policy.path=./final_model` and configure the robot and wrist camera for your hardware. The training camera key is `observation.images.wrist`. An example task is `Place the red cube in the tray.`
