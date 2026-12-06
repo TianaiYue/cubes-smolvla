@@ -1,0 +1,2 @@
+/smol_120_v1/checkpoints/*/pretrained_model/model.safetensors
+/smol_120_v1/checkpoints/*/training_state/optimizer_state.safetensors

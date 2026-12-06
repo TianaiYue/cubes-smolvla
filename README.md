@@ -6,7 +6,7 @@ Training code, demonstrations, and checkpoints for placing a cube of a requested
 
 - `train.py` prepares the local dataset and launches training. The original frame data and metadata are under `data/` and `meta/`. The prepared metadata and exact episode list are under `smol_120_v1_dataset/`.
 - `train.log` and `setup.log` are the original logs.
-- The [training release](https://github.com/TianaiYue/cubes-smolvla/releases/tag/smol-120-v1) contains the wrist-camera videos, every 2,000-step checkpoint with its optimizer and training state, and a standalone final model ZIP. Extract the video and checkpoint TAR files at the repository root to restore their original layout. SHA256SUMS lists the asset hashes.
+- The [training release](https://github.com/TianaiYue/cubes-smolvla/releases/tag/smol-120-v1) contains the wrist-camera videos, every 2,000-step checkpoint with its optimizer and training state, and a standalone final model ZIP. Browse the [checkpoint directory](smol_120_v1/checkpoints) on main for model configurations, processor files, training state metadata, and per-step download links. To restore model weights and optimizer tensors at their original paths, download the desired checkpoint TAR and extract it at the repository root. Extract the video TAR at the repository root to restore the dataset. SHA256SUMS lists the asset hashes.
 - `upstream/lerobot/` contains the inference and robot control source files from the installed Hugging Face LeRobot 0.4.4 package, with its license. Use the installed package to run these modules.
 
 ## Train
