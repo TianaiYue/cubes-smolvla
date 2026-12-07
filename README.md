@@ -21,3 +21,9 @@ python train.py --device cuda --output ./runs
 ## Load the final model
 
 Download `smol_120_v1_020000.zip` from the release, then run `unzip smol_120_v1_020000.zip -d final_model`. Set LeRobot's `--policy.path=./final_model` and configure the robot and wrist camera for your hardware. The training camera key is `observation.images.wrist`. An example task is `Place the red cube in the tray.`
+
+## Continued training to 100,000 steps
+
+The [brightness-augmented run](smol_120_v1_bright100k/) resumed the 20,000-step checkpoint and trained to step 100,000. The [training log](smol_120_v1_bright100k/train.log) and [launcher](smol_120_v1_bright100k/run.sh) are available alongside the checkpoint configurations. The launcher records the original cluster paths.
+
+The [100k release](https://github.com/TianaiYue/cubes-smolvla/releases/tag/smol-120-v1-bright100k) includes all 16 new checkpoints at 5,000-step intervals and standalone inference models at steps 60,000, 80,000 and 100,000. For robot inference, download the [final model ZIP](https://github.com/TianaiYue/cubes-smolvla/releases/download/smol-120-v1-bright100k/smol_120_v1_bright100k_100000.zip), extract it, and point LeRobot's `--policy.path` at the extracted directory.
